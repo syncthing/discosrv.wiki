@@ -6,13 +6,13 @@ In its current state, this guide is more useful to Windows users. Reading it may
 
 ## Installing
 
-Go to [releases](https://github.com/syncthing/discosrv/releases) and download the file appropriate for your operating system. Unpacking it will yield a binary called `discosrv` (or `discosrv.exe` on Windows). Start this in whatever way you are most comfortable with; double clicking should work in any graphical environment. At first start, discosrv will generate the directory `/var/discosrv` (`X:\var\discosrv` on Windows, where X is the partition `discosrv.exe´ is executed from) with configuration.
+Go to [releases](https://github.com/syncthing/discosrv/releases) and download the file appropriate for your operating system. Unpacking it will yield a binary called `discosrv` (or `discosrv.exe` on Windows). Start this in whatever way you are most comfortable with; double clicking should work in any graphical environment. At first start, discosrv will generate the directory `/var/discosrv` (`X:\var\discosrv` on Windows), where X is the partition `discosrv.exe´ is executed from) with configuration.
 
 ## Pointing Syncthing at discosrv
 
 By default, Syncthing uses the Global Discovery Server at announce.syncthing.net:22026. To make Syncthing use your own instance of discosrv, open up Syncthing's web GUI. Go to settings, Global Discovery Server and add discosrv's host address to the comma-separated list, e.g. `udp4://server_address_or_ip.tld:port_number`. Note that discosrv uses port 22026 by default. For discosrv to be available over the internet with a dynamic ip address, you will need a dynamic DNS service.
 
-discosrv_guide1.png
+![adding discosrv address to Syncthing](https://cloud.githubusercontent.com/assets/10774151/7230925/16645aa4-e772-11e4-8df6-f0af9d9ce8b2.png)
 
 ## Configuring
 
