@@ -6,7 +6,7 @@ In its current state, this guide is more useful to Windows users. Reading it may
 
 ## Installing
 
-Go to [releases](https://github.com/syncthing/discosrv/releases) and download the file appropriate for your operating system. Unpacking it will yield a binary called `discosrv` (or `discosrv.exe` on Windows). Start this in whatever way you are most comfortable with; double clicking should work in any graphical environment. At first start, discosrv will generate the directory `/var/discosrv` (`X:\var\discosrv` on Windows), where X is the partition `discosrv.exe´ is executed from) with configuration.
+Go to [releases](https://github.com/syncthing/discosrv/releases) and download the file appropriate for your operating system. Unpacking it will yield a binary called `discosrv` (or `discosrv.exe` on Windows). Start this in whatever way you are most comfortable with; double clicking should work in any graphical environment. At first start, discosrv will generate the directory `/var/discosrv` (`X:\var\discosrv` on Windows, where X is the partition `discosrv.exe´ is executed from) with configuration.
 
 ## Pointing Syncthing at discosrv
 
