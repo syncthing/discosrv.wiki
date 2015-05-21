@@ -36,7 +36,7 @@ The following instructions enables a working UDP-IPv4 discosrv instance on a Ubu
 
 (1) Copy the discosrv executable to /usr/local/bin and set permissions as follows: user root, group root, permissions 0755
 
-(2) Using putty, login to your VPS and execute the following command:
+(2) Using putty, login to your VPS and enter the following commands:
 
 $ cd /usr/local/bin 
 
