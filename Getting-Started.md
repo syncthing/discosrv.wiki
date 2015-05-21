@@ -54,7 +54,7 @@ $ nohup sudo discosrv -listen=":22026" &
 
 Now when you close the terminal, discosrv will still be running.
 
-(5) Set the Syncthing WebGUI settings for "Global Discovery Server" to point to UDP4://your.vps.ip.address:22026 and restart Syncthing. 
+(5) Set the Syncthing WebGUI settings for "Global Discovery Server" to point to udp4://your.vps.ip.address:22026 and restart Syncthing. 
 
 
 ### OSX
