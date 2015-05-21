@@ -32,7 +32,7 @@ Running discosrv with non-default settings requires passing the respective param
 
 ### Linux
 
-The following instructions enables a working UDP-IPv4 discosrv instance on a Ubuntu 32 bit VPS, and assumes the user has knowledge of basic linux commands. The author did not enable UDP-IPv6, and installed the server using a putty ssh connection. Your experience might be different. 
+The following instructions enables a IPv4 (UDP) discosrv instance on a Ubuntu 32 bit VPS server, and assumes the user has knowledge of basic linux commands. The author did not enable IPv6, and installed the server using a putty ssh connection. Your experience might be somewhat different. 
 
 (1) Copy the discosrv executable to /usr/local/bin and set permissions as follows: user root, group root, permissions 0755
 
@@ -42,15 +42,15 @@ $ cd /usr/local/bin
 
 $ sudo discosrv -listen=":22026"
 
-(3) Leave 1st terminal open and open a second putty terminal, login to VPS and execute:
+(3) Leave 1st terminal open and open a second putty terminal, login to the VPS and execute:
 
 $ sudo netstat -ulp
 The output should indicate that discosrv is listening on port 22026 in UDP (IPv4)
 
-(4) When you close the terminals, the installed discosrv will stop running. To enable an "always on" state, add nohup & to the terminal command. The correct command is:
+(4) When you close the putty terminals, the installed discosrv will stop running. To enable an "always on" state, add nohup & to the terminal command. The correct command is:
 
 $ nohup sudo discosrv -listen=":22026" & 
-Now you can close the terminal, and discosrv will still be running.
+Now when you close the terminal, discosrv will still be running.
 
 (5) Set the Syncthing WebGUI settings for "Global Discovery Server" to point to UDP4://your.vps.ip.address:22026 and restart Syncthing. 
 
