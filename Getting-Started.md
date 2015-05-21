@@ -39,6 +39,7 @@ The following instructions enables a working UDP-IPv4 discosrv instance on a Ubu
 (2) Using putty, login to your VPS and execute the following command:
 
 $ cd /usr/local/bin 
+
 $ sudo discosrv -listen=":22026"
 
 (3) Leave 1st terminal open and open a second putty terminal, login to VPS and execute:
