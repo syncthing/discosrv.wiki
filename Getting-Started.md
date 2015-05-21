@@ -2,7 +2,7 @@
 
 This guide assumes that you have already set up Syncthing. If you haven't yet, head over to [Syncthing: Getting Started](https://github.com/syncthing/syncthing/wiki/Getting-Started) first.
 
-In its current state, this guide is more useful to Windows users. Reading it may still help somewhat on OSX and Linux however.
+In its current state, this guide is useful to Windows and Linux (ubuntu server) users. Reading it may still help somewhat on OSX however.
 
 ## Installing
 
@@ -31,6 +31,27 @@ Running discosrv with non-default settings requires passing the respective param
     -unknown-file="": Unknown packet log file name
 
 ### Linux
+
+The following instructions enables a working UDP-IPv4 discosrv instance on a Ubuntu 32 bit VPS and assumes the user understands basic linux commands. The author did not enable UDP-IPv6 and installed the server using a putty ssh connection - your experience might be different. 
+
+(1) Copy the discosrv executable to /usr/local/bin and set permissions as follows: user root, group root, permissions 0755
+
+(2) In putty, login to your VPS and execute the following command:
+
+$ cd /usr/local/bin 
+$ sudo discosrv -listen=":22026"
+
+(3) Leave 1st terminal open and open a second putty terminal, login to VPS and execute:
+
+sudo netstat -ulp
+The output should indicate that discosrv is listening on port 22026 in UDP (IPv4)
+
+(4) When you close the terminals, the installed discosrv will stop running. To enable an "always on" state, add nohup & to the terminal command. The correct command is:
+
+nohup sudo discosrv -listen=":22026" &
+
+(5) Set the WebGUI settings for "Global Discovery Server" to point to UDP4://your.vps.ip.address:22026 and restart Syncthing. 
+
 
 ### OSX
 
