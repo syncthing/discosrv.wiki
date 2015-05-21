@@ -45,11 +45,13 @@ $ sudo discosrv -listen=":22026"
 (3) Leave 1st terminal open and open a second putty terminal, login to the VPS and execute:
 
 $ sudo netstat -ulp
+
 The output should indicate that discosrv is listening on port 22026 in UDP (IPv4)
 
 (4) When you close the putty terminals, the installed discosrv will stop running. To enable an "always on" state, add nohup & to the terminal command. The correct command is:
 
 $ nohup sudo discosrv -listen=":22026" & 
+
 Now when you close the terminal, discosrv will still be running.
 
 (5) Set the Syncthing WebGUI settings for "Global Discovery Server" to point to UDP4://your.vps.ip.address:22026 and restart Syncthing. 
